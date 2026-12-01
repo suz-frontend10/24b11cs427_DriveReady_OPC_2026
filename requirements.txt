@@ -1,0 +1,11 @@
+langchain
+langchain-groq
+langgraph
+groq
+openai
+chromadb
+gspread
+google-auth
+python-dotenv
+pydantic
+typing_extensions
