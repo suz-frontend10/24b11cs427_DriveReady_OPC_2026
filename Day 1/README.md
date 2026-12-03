@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 TL;DR (Quick Summary)
+## 📌TO DO 
 
 Today we built our very first AI assistant for **Sweet Crumbs Home Bakery**. We learned:
 1. How to connect Python to a free AI model (**Groq**) safely without exposing our secret key.
